@@ -1,17 +1,17 @@
 package guru.springframework.sfgpetclinic.ui.controller;
 
 import org.springframework.stereotype.Controller;
-import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.GetMapping;
 
 @Controller
 public class IndexController {
 
-    @RequestMapping({ "", "/", "index", "index.html" })
+    @GetMapping({ "", "/", "index", "index.html" })
     public String index() {
         return "index";
     }
 
-    @RequestMapping({ "/oups" })
+    @GetMapping({ "/oups" })
     public String ooopsHandler() {
         return "notimplemented";
     }
