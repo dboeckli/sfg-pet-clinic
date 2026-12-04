@@ -1,5 +1,13 @@
 # sfg-pet-clinic
 
+[![Maven Build](https://github.com/dboeckli/sfg-pet-clinic/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/sfg-pet-clinic/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_sfg-pet-clinic&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_sfg-pet-clinic)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_sfg-pet-clinic&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_sfg-pet-clinic)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_sfg-pet-clinic&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_sfg-pet-clinic)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_sfg-pet-clinic&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_sfg-pet-clinic)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_sfg-pet-clinic&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_sfg-pet-clinic)
+
 ## Abstract
 
 This project is a modern implementation of the classic Spring Pet Clinic application, developed using Spring Boot 4 and Java 25. It demonstrates best practices in Java development and cloud-native deployments. The application is built with a modular multi-module architecture, utilizing Spring Data JPA for data persistence, Spring MVC for the web interface, and Lombok for reducing boilerplate code.
@@ -214,3 +222,7 @@ or just run
 .\mvnw clean install
 ```
 
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.
