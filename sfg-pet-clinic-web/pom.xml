@@ -187,7 +187,7 @@
             Configure maven settings of IntelliJ to use your personal settings.xml 
             -->
       <id>github</id>
-      <url>https://maven.pkg.github.com/${project.organization.name}/${project.artifactId}</url>
+      <url>https://maven.pkg.github.com/dboeckli/sfg-pet-clinic</url>
     </repository>
   </repositories>
 
